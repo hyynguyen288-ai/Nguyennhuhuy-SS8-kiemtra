@@ -1,0 +1,85 @@
+
+.title{
+    color:white;
+    text-align: center;
+    background-color: #0EA5E9;
+    border-radius: 15px;
+    padding:35px;
+}
+nav{
+    text-align: center;
+    background-color: #E0F2FE;
+    font-weight: bold;
+    padding:20px;
+    margin:10px;
+    border-radius: 10px;
+}
+.trangChu{
+    color: purple;
+    padding:30px;
+}
+.trangChu:hover{
+    color: white;
+    background-color: #0284C7;
+    padding:10px;
+    border-radius: 15px;
+}
+
+.gioiThieu{
+    color: purple; 
+    padding:30px; 
+
+}
+.gioiThieu:hover{
+    color: white;
+    background-color: #0284C7;
+    padding:10px;
+    border-radius: 15px;
+}
+.bacSi{
+    color: purple;
+    padding:30px;
+}
+.bacSi:hover{
+    color: white;
+    background-color: #0284C7;
+    padding:10px;
+    border-radius: 15px;
+}
+.dichVu{
+    color: purple;
+    padding:30px;
+}    
+.dichVu:hover{
+    color: white;
+    background-color: #0284C7;
+    padding:10px;
+    border-radius: 15px;
+}
+
+.introduce{
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+}
+.doctor{
+    background-color: #ECFEFF;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+    border-left: #0284C7 10px solid;
+}
+
+footer{
+    background-color: #0F172A;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    margin-bottom: 0;
+    border-radius: 15px;
+    margin-top:110px;
+}
+body{
+    background-color: #F1F5F9;
+}
